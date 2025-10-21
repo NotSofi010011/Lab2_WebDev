@@ -1,0 +1,31 @@
+body {
+    background-color: #008000;
+    color: #3d0010;
+}
+
+a{
+    color: #404040;
+}
+
+.maroon_semibold {
+    color: #95000a;
+    font-weight: 600; 
+}
+
+
+.p_talic {
+    color: grey;
+    font-style: italic;
+}
+
+.redword {
+    color: red;
+}
+
+.img_left{
+    float: left;
+}
+
+.img_right{
+    float: right;
+}
